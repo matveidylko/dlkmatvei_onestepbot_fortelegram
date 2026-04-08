@@ -1,0 +1,51 @@
+# Секреты и конфиги
+.env
+*.env
+
+# База данных
+*.db
+*.sqlite
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+ENV/
+
+# Telethon сессии
+*.session
+*.session-journal
+
+# Логи
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Тесты
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docker данные
+data/

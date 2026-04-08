@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data          # БД и файлы
+    environment:
+      - DATABASE_URL=sqlite+aiosqlite:///./data/bot_onestep.db
+    healthcheck:
+      test: ["CMD", "python", "-c", "import asyncio; asyncio.run(__import__('aiosqlite').connect('./data/bot_onestep.db'))"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
